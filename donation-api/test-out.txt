@@ -1,0 +1,239 @@
+﻿
+> donation-api@1.0.0 test
+> jest
+
+node.exe : FAIL tests/unit/tokens.test.ts
+Au caractère Ligne:1 : 1
++ & "C:\Program Files\nodejs/node.exe" "C:\Users\RPC\AppData\Roaming\np ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (FAIL tests/unit/tokens.test.ts:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  ÔùÅ Test suite failed to run
+
+    [96mtests/setup.ts[0m:[93m15[0m:[93m1[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m15[0m jest.mock("../src/middlewares/rateLimiter", () => ({
+    [7m  [0m [91m~~~~[0m
+    [96mtests/setup.ts[0m:[93m24[0m:[93m1[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m24[0m jest.mock("../src/config/redis", () => ({
+    [7m  [0m [91m~~~~[0m
+    [96mtests/setup.ts[0m:[93m26[0m:[93m11[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m26[0m     call: jest.fn().mockResolvedValue(0),
+    [7m  [0m [91m          ~~~~[0m
+    [96mtests/setup.ts[0m:[93m27[0m:[93m11[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m27[0m     quit: jest.fn().mockResolvedValue(undefined),
+    [7m  [0m [91m          ~~~~[0m
+    [96mtests/setup.ts[0m:[93m29[0m:[93m15[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m29[0m   closeRedis: jest.fn().mockResolvedValue(undefined),
+    [7m  [0m [91m              ~~~~[0m
+    [96mtests/setup.ts[0m:[93m32[0m:[93m1[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m32[0m jest.mock("../src/config/bullBoard", () => ({
+    [7m  [0m [91m~~~~[0m
+    [96mtests/setup.ts[0m:[93m33[0m:[93m20[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m33[0m   attachBullBoard: jest.fn(),
+    [7m  [0m [91m                   ~~~~[0m
+
+FAIL tests/integration/auth.routes.test.ts
+  ÔùÅ Test suite failed to run
+
+    [96mtests/setup.ts[0m:[93m15[0m:[93m1[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m15[0m jest.mock("../src/middlewares/rateLimiter", () => ({
+    [7m  [0m [91m~~~~[0m
+    [96mtests/setup.ts[0m:[93m24[0m:[93m1[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m24[0m jest.mock("../src/config/redis", () => ({
+    [7m  [0m [91m~~~~[0m
+    [96mtests/setup.ts[0m:[93m26[0m:[93m11[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m26[0m     call: jest.fn().mockResolvedValue(0),
+    [7m  [0m [91m          ~~~~[0m
+    [96mtests/setup.ts[0m:[93m27[0m:[93m11[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m27[0m     quit: jest.fn().mockResolvedValue(undefined),
+    [7m  [0m [91m          ~~~~[0m
+    [96mtests/setup.ts[0m:[93m29[0m:[93m15[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m29[0m   closeRedis: jest.fn().mockResolvedValue(undefined),
+    [7m  [0m [91m              ~~~~[0m
+    [96mtests/setup.ts[0m:[93m32[0m:[93m1[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m32[0m jest.mock("../src/config/bullBoard", () => ({
+    [7m  [0m [91m~~~~[0m
+    [96mtests/setup.ts[0m:[93m33[0m:[93m20[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m33[0m   attachBullBoard: jest.fn(),
+    [7m  [0m [91m                   ~~~~[0m
+
+FAIL tests/unit/pagination.test.ts
+  ÔùÅ Test suite failed to run
+
+    [96mtests/setup.ts[0m:[93m15[0m:[93m1[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m15[0m jest.mock("../src/middlewares/rateLimiter", () => ({
+    [7m  [0m [91m~~~~[0m
+    [96mtests/setup.ts[0m:[93m24[0m:[93m1[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m24[0m jest.mock("../src/config/redis", () => ({
+    [7m  [0m [91m~~~~[0m
+    [96mtests/setup.ts[0m:[93m26[0m:[93m11[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m26[0m     call: jest.fn().mockResolvedValue(0),
+    [7m  [0m [91m          ~~~~[0m
+    [96mtests/setup.ts[0m:[93m27[0m:[93m11[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m27[0m     quit: jest.fn().mockResolvedValue(undefined),
+    [7m  [0m [91m          ~~~~[0m
+    [96mtests/setup.ts[0m:[93m29[0m:[93m15[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m29[0m   closeRedis: jest.fn().mockResolvedValue(undefined),
+    [7m  [0m [91m              ~~~~[0m
+    [96mtests/setup.ts[0m:[93m32[0m:[93m1[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m32[0m jest.mock("../src/config/bullBoard", () => ({
+    [7m  [0m [91m~~~~[0m
+    [96mtests/setup.ts[0m:[93m33[0m:[93m20[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m33[0m   attachBullBoard: jest.fn(),
+    [7m  [0m [91m                   ~~~~[0m
+
+FAIL tests/integration/donations.routes.test.ts
+  ÔùÅ Test suite failed to run
+
+    [96mtests/setup.ts[0m:[93m15[0m:[93m1[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m15[0m jest.mock("../src/middlewares/rateLimiter", () => ({
+    [7m  [0m [91m~~~~[0m
+    [96mtests/setup.ts[0m:[93m24[0m:[93m1[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m24[0m jest.mock("../src/config/redis", () => ({
+    [7m  [0m [91m~~~~[0m
+    [96mtests/setup.ts[0m:[93m26[0m:[93m11[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m26[0m     call: jest.fn().mockResolvedValue(0),
+    [7m  [0m [91m          ~~~~[0m
+    [96mtests/setup.ts[0m:[93m27[0m:[93m11[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m27[0m     quit: jest.fn().mockResolvedValue(undefined),
+    [7m  [0m [91m          ~~~~[0m
+    [96mtests/setup.ts[0m:[93m29[0m:[93m15[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m29[0m   closeRedis: jest.fn().mockResolvedValue(undefined),
+    [7m  [0m [91m              ~~~~[0m
+    [96mtests/setup.ts[0m:[93m32[0m:[93m1[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m32[0m jest.mock("../src/config/bullBoard", () => ({
+    [7m  [0m [91m~~~~[0m
+    [96mtests/setup.ts[0m:[93m33[0m:[93m20[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m33[0m   attachBullBoard: jest.fn(),
+    [7m  [0m [91m                   ~~~~[0m
+
+FAIL tests/integration/campaigns.routes.test.ts
+  ÔùÅ Test suite failed to run
+
+    [96mtests/setup.ts[0m:[93m15[0m:[93m1[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m15[0m jest.mock("../src/middlewares/rateLimiter", () => ({
+    [7m  [0m [91m~~~~[0m
+    [96mtests/setup.ts[0m:[93m24[0m:[93m1[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m24[0m jest.mock("../src/config/redis", () => ({
+    [7m  [0m [91m~~~~[0m
+    [96mtests/setup.ts[0m:[93m26[0m:[93m11[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m26[0m     call: jest.fn().mockResolvedValue(0),
+    [7m  [0m [91m          ~~~~[0m
+    [96mtests/setup.ts[0m:[93m27[0m:[93m11[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m27[0m     quit: jest.fn().mockResolvedValue(undefined),
+    [7m  [0m [91m          ~~~~[0m
+    [96mtests/setup.ts[0m:[93m29[0m:[93m15[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m29[0m   closeRedis: jest.fn().mockResolvedValue(undefined),
+    [7m  [0m [91m              ~~~~[0m
+    [96mtests/setup.ts[0m:[93m32[0m:[93m1[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m32[0m jest.mock("../src/config/bullBoard", () => ({
+    [7m  [0m [91m~~~~[0m
+    [96mtests/setup.ts[0m:[93m33[0m:[93m20[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m33[0m   attachBullBoard: jest.fn(),
+    [7m  [0m [91m                   ~~~~[0m
+
+FAIL tests/unit/donation.service.test.ts
+  ÔùÅ Test suite failed to run
+
+    [96mtests/setup.ts[0m:[93m15[0m:[93m1[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m15[0m jest.mock("../src/middlewares/rateLimiter", () => ({
+    [7m  [0m [91m~~~~[0m
+    [96mtests/setup.ts[0m:[93m24[0m:[93m1[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m24[0m jest.mock("../src/config/redis", () => ({
+    [7m  [0m [91m~~~~[0m
+    [96mtests/setup.ts[0m:[93m26[0m:[93m11[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m26[0m     call: jest.fn().mockResolvedValue(0),
+    [7m  [0m [91m          ~~~~[0m
+    [96mtests/setup.ts[0m:[93m27[0m:[93m11[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m27[0m     quit: jest.fn().mockResolvedValue(undefined),
+    [7m  [0m [91m          ~~~~[0m
+    [96mtests/setup.ts[0m:[93m29[0m:[93m15[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m29[0m   closeRedis: jest.fn().mockResolvedValue(undefined),
+    [7m  [0m [91m              ~~~~[0m
+    [96mtests/setup.ts[0m:[93m32[0m:[93m1[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m32[0m jest.mock("../src/config/bullBoard", () => ({
+    [7m  [0m [91m~~~~[0m
+    [96mtests/setup.ts[0m:[93m33[0m:[93m20[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m33[0m   attachBullBoard: jest.fn(),
+    [7m  [0m [91m                   ~~~~[0m
+
+FAIL tests/unit/auth.service.test.ts
+  ÔùÅ Test suite failed to run
+
+    [96mtests/setup.ts[0m:[93m15[0m:[93m1[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m15[0m jest.mock("../src/middlewares/rateLimiter", () => ({
+    [7m  [0m [91m~~~~[0m
+    [96mtests/setup.ts[0m:[93m24[0m:[93m1[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m24[0m jest.mock("../src/config/redis", () => ({
+    [7m  [0m [91m~~~~[0m
+    [96mtests/setup.ts[0m:[93m26[0m:[93m11[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m26[0m     call: jest.fn().mockResolvedValue(0),
+    [7m  [0m [91m          ~~~~[0m
+    [96mtests/setup.ts[0m:[93m27[0m:[93m11[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m27[0m     quit: jest.fn().mockResolvedValue(undefined),
+    [7m  [0m [91m          ~~~~[0m
+    [96mtests/setup.ts[0m:[93m29[0m:[93m15[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m29[0m   closeRedis: jest.fn().mockResolvedValue(undefined),
+    [7m  [0m [91m              ~~~~[0m
+    [96mtests/setup.ts[0m:[93m32[0m:[93m1[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m32[0m jest.mock("../src/config/bullBoard", () => ({
+    [7m  [0m [91m~~~~[0m
+    [96mtests/setup.ts[0m:[93m33[0m:[93m20[0m - [91merror[0m[90m TS2304: [0mCannot find name 'jest'.
+
+    [7m33[0m   attachBullBoard: jest.fn(),
+    [7m  [0m [91m                   ~~~~[0m
+
+Test Suites: 7 failed, 7 total
+Tests:       0 total
+Snapshots:   0 total
+Time:        22.87 s
+Ran all test suites.

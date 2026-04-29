@@ -1,0 +1,40 @@
+import { z } from "zod";
+declare const envSchema: z.ZodObject<{
+    NODE_ENV: z.ZodDefault<z.ZodEnum<{
+        production: "production";
+        development: "development";
+        test: "test";
+    }>>;
+    PORT: z.ZodDefault<z.ZodCoercedNumber<unknown>>;
+    DATABASE_URL: z.ZodString;
+    REDIS_URL: z.ZodString;
+    JWT_ACCESS_SECRET: z.ZodString;
+    JWT_REFRESH_SECRET: z.ZodString;
+    JWT_ACCESS_EXPIRES_IN: z.ZodDefault<z.ZodString>;
+    JWT_REFRESH_EXPIRES_IN: z.ZodDefault<z.ZodString>;
+    BCRYPT_ROUNDS: z.ZodDefault<z.ZodCoercedNumber<unknown>>;
+    FRONTEND_URL: z.ZodString;
+    CLOUDINARY_CLOUD_NAME: z.ZodOptional<z.ZodString>;
+    CLOUDINARY_API_KEY: z.ZodOptional<z.ZodString>;
+    CLOUDINARY_API_SECRET: z.ZodOptional<z.ZodString>;
+    STRIPE_SECRET_KEY: z.ZodOptional<z.ZodString>;
+    STRIPE_WEBHOOK_SECRET: z.ZodOptional<z.ZodString>;
+    PAYPAL_CLIENT_ID: z.ZodOptional<z.ZodString>;
+    PAYPAL_CLIENT_SECRET: z.ZodOptional<z.ZodString>;
+    PAYPAL_MODE: z.ZodDefault<z.ZodEnum<{
+        sandbox: "sandbox";
+        live: "live";
+    }>>;
+    FIREBASE_PROJECT_ID: z.ZodOptional<z.ZodString>;
+    FIREBASE_CLIENT_EMAIL: z.ZodOptional<z.ZodString>;
+    FIREBASE_PRIVATE_KEY: z.ZodOptional<z.ZodString>;
+    SMTP_HOST: z.ZodOptional<z.ZodString>;
+    SMTP_PORT: z.ZodOptional<z.ZodCoercedNumber<unknown>>;
+    SMTP_USER: z.ZodOptional<z.ZodString>;
+    SMTP_PASS: z.ZodOptional<z.ZodString>;
+    SMTP_FROM: z.ZodOptional<z.ZodString>;
+}, z.core.$strip>;
+export type Env = z.infer<typeof envSchema>;
+export declare function loadEnv(): Env;
+export declare function getEnv(): Env;
+export {};
